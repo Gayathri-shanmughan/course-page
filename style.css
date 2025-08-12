@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 2000px;
+}
+.banner img{
+    background-size: cover;
+    filter: saturate(85%);
+    width: 100%;
+}
+
+
+.logo img{
+    width: 300px;
+    height: 65px;
+    margin-top: 11px;
+    margin-left: 35px;
+}
+nav{
+    display: flex;
+    background-color: white;
+    height: 80px;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    box-shadow:  0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+.navbar{
+    width: 800px;
+    justify-content: space-evenly;
+    margin-top: 23px;
+    margin-left: 30px;
+}
+ul li{
+    list-style: none;
+    display: inline-block;
+    margin:10px ;
+    
+}
+ul li a{
+    text-decoration: none;
+    color: rgb(75, 11, 226);
+    font-family: sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    font-weight: lighter;
+}
+ul li a:hover{
+    color: rgb(120, 2, 231);
+    cursor: pointer;
+}
+.content{
+    margin-top: 120px;
+    display: flex;
+    
+}
+.search{
+    margin-left: 100px;
+    margin-top: 2px;
+    
+}
+.search input{
+    height: 45px;
+    width: 380px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.search input::placeholder{
+    padding: 9px;
+    font-size: 16px;
+    color: rgba(119, 13, 219, 0.575);
+}
+.select select{
+    height: 48px;
+    width: 200px;
+    background-color: rgba(127, 255, 212, 0.349);
+    border: none;
+    border-radius: 5px;
+    color: rgba(0, 0, 0, 0.555);
+    font-size: 16px;
+    padding: 5px;
+    margin-top: 2px;
+    margin-left: 450px;
+}
+.sort{
+    margin-top: 0;
+}
+.row{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+.col{
+    background-color: rgb(255, 255, 255);
+    margin: 2px;
+    width: 400px;
+    height: 580px;
+    border-radius: 5px;
+     border: 1px solid rgba(0, 0, 0, 0.123);
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+.col:hover{
+    box-shadow: 15px 15px 30px rgba(188, 192, 189, 0.466),
+    -15px -15px 30px rgb(129, 124, 124);
+}
+.icon{
+    width: 15px;
+    height: 15px;
+}
+.col img{
+    width: 350px;
+     padding: 23px;
+     height: 200px;
+    
+     border-radius: 30px;
+   
+}
+.container{
+    margin-top:0;
+   margin-left: 20px;
+   padding-right: 20px;
+   
+}
+.container a{
+    text-decoration: none;
+    color: #0a3a5a;
+    
+    font-weight: bold;
+    font-size: 18px;
+}
+.time{
+    display: flex;
+    width: 350px;
+    margin-left: 13px;
+    justify-content: space-between;
+    color: #1c4966;
+}
+.description{
+    padding: 23px;
+    color: #1c4966;
+}
+.award{
+    display: flex;
+    margin-left: 90px;
+    color: #1c4966;
+}
+footer{
+    background-color:#0a335a;
+    height: 950px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+footer .logo{
+    width: 300px;
+    height: 65px;
+     margin-top: 100px;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+.col2 ul li a{
+    color: white;
+}
+.col3{
+    margin-top: 130px;
+
+}
+.col4{
+    margin-top: 130px;
+}
+.col3 a{
+    color: white;
+}
+.col4{
+    color: white;
+}
+.col2:hover{
+    color: blueviolet;
+}
+/* .col p{
+    text-align: justify;
+}
+
+.time{
+    display: flex;
+    margin: 5px;
+}
+.award{
+    display: flex;
+}
+.topic{
+    
+    font-size: 18px;
+} */

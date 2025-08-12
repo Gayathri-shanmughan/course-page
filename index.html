@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminar Technolab</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/png" href="data:image/jpeg;base64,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">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+        <img src="https://d3eqn3hw2x95rk.cloudfront.net/logo/logo_wide_2.png" alt="">
+        </div>
+        <div class="navbar">
+            <ul type="none">
+                <li><a href="Home">Home</a></li>
+                <li><a href="Home">Courses</a></li>
+                <li><a href="Home">Placements</a></li>
+                <li><a href="Home">Blog</a></li>
+                <li><a href="Home">About Us</a></li>
+                <li><a href="Home">Contact</a></li>
+                <li><a href="Home">Hire From Us</a></li>
+                <li><a href="Home">More</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <section style="position: relative; z-index: -1; color: white; ">
+        <div class="banner">
+        <img style="position: absolute;" src="https://media.istockphoto.com/id/1097011010/photo/students-taking-exam-in-classroom-education-test-and-literacy-concept-cropped-shot-hand-detail.jpg?s=612x612&w=0&k=20&c=uvVFfdtwBNqC0Osn_Bp7xhjAwSxN9IKQMs_zOav4Fjg=" alt="">
+    </div>
+    <div style="position: absolute; margin-top: 200px; margin-left: 30px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;" class="heading">
+        <h1 style="font-size: 50px;">Courses</h1><br><br>
+        <p style="font-size: 18px;">Luminar Technolab > Courses</p>
+    </div>
+    </section>
+    <section class="content" style="margin-top: 500px;">
+        <div class="search">
+        <input type="text" placeholder="Search">
+    </div>
+    <div class="select">
+        <select name="" id="">
+            <option value="">All Courses</option>
+            <option value="">New One</option>
+            <option value="">Recommmended</option>
+            <option value="">Most Placed</option>
+        </select>
+    </div>
+    <div class="sort">
+        <img src="./Screenshot 2025-08-11 002844.png" alt="">
+    </div>
+    </section><br><br>
+    <section >
+        <div class="course">
+        <div class="row">
+            <div class="col">
+                <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">PYTHON DATA SCIENCE - ML - AI - & Power BI</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>10 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>7 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.95)</p>
+                   </div>
+                    <p class="description">Python, SQL, Data Analytics (EDA), Machine Learning, Deep Learning, NLP, Gen AI, Power BI, AWS Cloud</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold;  margin-top: 20px;">See More..</p>
+            </div>
+            <div class="col">
+                 <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/django-course-thumbnail.jpg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">Python Django - React - Full Stack Web Development Expert</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>5 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>6.5 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.67)</p>
+                   </div>
+                    <p class="description">Core Python, Basics of Programming, Unix Commands, Advanced Python, Django Framework, REST API, Git, ReactJs, Web Concepts & Tools.</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold;">See More..</p>
+            
+            </div>
+            <div class="col">
+                 <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/data_analysis_Khz1Nw4.jpg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">PYTHON DATA SCIENCE - ML - AI - & Power BI</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>4 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>5 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.9)</p>
+                   </div>
+                    <p class="description">Luminar Technolab provides best Flutter Training with 100% Job Placement assistance. Get trained from industry experts & start your IT career.</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold; margin-top: 20px;">See More..</p>
+            
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/mearn.jpg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">MEA(R)N Stack Web Development Expert</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>7 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>6 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.98)</p>
+                   </div>
+                    <p class="description">HTML, CSS, Bootstrap, Javascript, Typescript, Git, Angular, React.js, Next. js, Node.js, Express.js & MongoDB</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold;  margin-top: 20px;">See More..</p>
+            </div>
+            <div class="col">
+                 <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/asp.net.jpg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">Asp.net MVC with Angular - Full Stack</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>9 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>5 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.78)</p>
+                   </div>
+                    <p class="description">Introduction, Git installation, Repository creation in GitHub, Commands in git, Real time code integration.</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold;">See More..</p>
+            
+            </div>
+            <div class="col">
+                 <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/flutter.webp" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">Best Flutter Training In Kochi (Cochin) & Calicut (Kozhikode)</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>4 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>5 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.9)</p>
+                   </div>
+                    <p class="description">Luminar Technolab provides best Flutter Training with 100% Job Placement assistance. Get trained from industry experts & start your IT career.</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold; margin-top: 20px;">See More..</p>
+            
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/1704974672404.jpeg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">Software Testing Training (AI Powered) - Manual & Automation</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>11 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>5 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.88)</p>
+                   </div>
+                    <p class="description">Luminar Technolab provides best Software Testing Training in Kochi, Calicut & Trivandrum with 100% Job Placement assistance. Get trained from industry experts & start your IT career.</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold;  margin-top: 20px;">See More..</p>
+            </div>
+            <div class="col">
+                 <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/spring_M2WFgIG.jpg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">Java Spring Full Stack Development</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>8 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>4 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.76)</p>
+                   </div>
+                    <p class="description">Java Fundamentals, OOPS, Advanced Java, Java Database Programming, JDK New Features, JAVA Enterprise Edition (Java EE) ....</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold;">See More..</p>
+            
+            </div>
+             <div class="col">
+                 <img src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/robotic.jpeg" alt="">
+               <div class="container">
+                 <p> <a class="topic" href="">Robotics with AI & IoT Training</a></p><br>
+             </div>
+             <div class="time">
+
+                        <p><i class="fa-regular fa-file-lines"></i>9 modules</p>
+                     
+                        <p><i class="fa-regular fa-clock"></i>5 Months</p>
+                    
+                        <p><i class="fa-solid fa-star" style="color: #FFD43B;"></i>(4.98)</p>
+                   </div>
+                    <p class="description">AI-Driven Control Systems: Integrating AI, ML, IoT, and robotics Real-world applications: Autonomous robots for industries...</p>
+                    <div class="award">
+                        <i class="fa-solid fa-award"></i>
+                        <p>100% Placement Assistance</p>
+                        <i class="fa-solid fa-award"></i>
+                    </div><br><br>
+
+                <p style=" color: #1c4966; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold;">See More..</p>
+            
+            </div>
+           
+        </div>
+    </div>
+    
+    </section>
+</body>
+<footer>
+    <div class="footer">
+        <div>
+             <div class="logo">
+            <img src="https://d3eqn3hw2x95rk.cloudfront.net/logo/logo_wide_2.png " alt="">
+        </div><br><br>
+       <div style="display: flex; margin-left: 20px;">
+         <div>
+            <img style="height: 100px ; width: 130px;" src="https://www.luminartechnolab.com/static/assets/img/iso.088bb326.png" alt="">
+        </div>
+        <div>
+            <img style="height: 100px ; width: 130px;" src="https://www.luminartechnolab.com/static/assets/img/iao-seal.png" alt="">
+        </div>
+       </div><br><br>
+        <div style="margin-left: 30px;">
+            <img  style="height: 70px ; width: 130px;" src="https://www.luminartechnolab.com/static/assets/img/download.png" alt="">
+        </div><br><br>
+         <div class="social-icons" style="margin-left: 30px; ">
+                <a href="#"><i class="fab fa-facebook-f" style="color: white;"></i></a>
+                <a href="#"><i class="fab fa-instagram" style="color: white;"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in" style="color: white;"></i></a>
+                <a href="#"><i class="fab fa-youtube" style="color: white;"></i></a>
+            </div>
+        </div>
+       
+           <div class="col2" style="width: 250px; margin-top: 130px; color: white;">
+            <h4 style="font-size: 25px;"> Resources</h4><br>
+            <ul>
+                <li><a href="#">Python Data Analytics with Power BI</a></li>
+                <li><a href="#">Best Flutter Training In Kochi (Cochin) & Calicut (Kozhikode)</a></li>
+                <li><a href="#">Asp.net MVC with Angular - Full Stack</a></li>
+                <li><a href="#">Python Django - React - Full Stack Web Development Expert</a></li>
+                <li><a href="#">PYTHON DATA SCIENCE - ML - AI - & Power BI</a></li>
+                <li><a href="#">Software Testing Training (AI Powered) - Manual & Automation</a></li>
+                <li><a href="#">MEA(R)N Stack Web Development Expert</a></li>
+                <li><a href="#">Robotics with AI & IoT Training</a></li>
+                <li><a href="#">Java Spring Full Stack Development</a></li>
+            </ul>
+        </div>
+          <div class="col3" style="width: 200px; color: white;">
+            <h4 style="font-size: 25px;">Usefull Links</h4><br>
+            <ul>
+                <li><a href="#">Refund & Cancellation Policy</a></li>
+                <li><a href="#">Certification & Affiliation</a></li>
+                <li><a href="#">Our Trainers</a></li>
+                <li><a href="#">Our Courses</a></li>
+            </ul>
+        </div>
+        <div class="col4">
+            <h4 style="font-size: 25px;">Contact Us</h4><br>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Kakkanad, Kochi, Kerala</p>
+                <p><i class="fas fa-phone"></i> +91 12345 67890</p>
+                <p><i class="fas fa-envelope"></i> info@luminartechnolab.com</p>
+            </div>
+        </div>
+</div>
+<hr style="color: white;">
+<div class="footerl" style="color: white; display: flex; justify-content: space-evenly; margin-top: 25px;">
+    <div>
+        <p>Copyright © 2025 Luminar Technolab - Best Software Training <br>Institute in Kochi. All rights reserved.</p>
+    </div>
+    <div>
+        Designed by Luminar R & D Team
+    </div>
+    <div>
+        Privacy Policy
+Terms & Condition
+    </div>
+</div>
+</footer>
+</html>
